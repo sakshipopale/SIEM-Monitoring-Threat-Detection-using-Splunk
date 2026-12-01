@@ -1,0 +1,4 @@
+index=* sourcetype="WinEventLog:Security" EventCode=4624
+| rex field=_raw "Logon Type:\s+(?<Logon_Type>\d+)"
+| stats count as Successful_Logins by Logon_Type
+| sort -Successful_Logins
