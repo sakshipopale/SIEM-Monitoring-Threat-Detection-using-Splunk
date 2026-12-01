@@ -1,0 +1,6 @@
+index=* sourcetype="WinEventLog:Security" EventCode=4625
+| rex field=_raw "Logon Type:\s+(?<Logon_Type>\d+)"
+| rex field=_raw "Account Name:\s+(?<Failed_Account>[^\r\n]+)"
+| rex field=_raw "Source Network Address:\s+(?<Source_IP>[^\r\n]+)"
+| table _time host EventCode Failed_Account Logon_Type Source_IP
+| sort -_time
