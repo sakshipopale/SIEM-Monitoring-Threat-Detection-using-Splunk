@@ -43,6 +43,9 @@ The project includes a Windows Security Monitoring Dashboard with five panels:
 ## Repository Structure
 
 ```text
+## Project Structure
+
+```text
 SIEM-Monitoring-Threat-Detection-using-Splunk/
 │
 ├── SPL-Queries/
@@ -62,6 +65,13 @@ SIEM-Monitoring-Threat-Detection-using-Splunk/
 │
 └── README.md
 ```
+
+### Project Resources
+
+- [SPL Queries](SPL-Queries/)
+- [Investigation Report](Investigation/Windows_Login_Investigation.md)
+- [Dashboard Documentation](Dashboard/Dashboard_Description.md)
+- [Evidence and Screenshots](Evidence/)
 
 ## Learning Outcomes
 
