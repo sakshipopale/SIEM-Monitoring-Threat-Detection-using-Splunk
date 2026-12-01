@@ -35,15 +35,26 @@ The project includes a Windows Security Monitoring Dashboard with five panels:
 
 ## Key Findings
 
+
 - 1,102 successful logon events observed.
 - 2 failed logon events identified.
 - Both failed events were recorded on the local Windows machine.
 - No repeated failed login activity meeting the configured threshold of two attempts within five minutes was observed.
+- The investigation covers Windows Security Events collected from a single monitored endpoint.
+- The repeated-failure detection is a basic SPL threshold query, not an automatically scheduled alert.
 
-## Repository Structure
 
-```text
-## Project Structure
+
+
+
+
+
+
+You have accidentally duplicated the heading and opened an extra code block.
+
+Replace that entire section with this:
+
+<WritingBlock id="63821" variant="document">## Project Structure
 
 ```text
 SIEM-Monitoring-Threat-Detection-using-Splunk/
@@ -64,7 +75,6 @@ SIEM-Monitoring-Threat-Detection-using-Splunk/
 │   └── Splunk dashboard screenshots
 │
 └── README.md
-```
 
 ### Project Resources
 
