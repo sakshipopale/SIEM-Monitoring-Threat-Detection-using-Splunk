@@ -1,0 +1,7 @@
+index=* sourcetype="WinEventLog:Security" EventCode=4625
+| bin _time span=5m
+| stats count as failed_attempts by _time host
+| where failed_attempts >= 2
+| eval Alert="Multiple failed login attempts detected"
+| table _time host failed_attempts Alert
+| sort -failed_attempts
