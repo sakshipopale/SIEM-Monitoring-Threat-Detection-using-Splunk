@@ -61,7 +61,9 @@ The available evidence indicates local authentication failures and does not esta
 
 A Splunk search was created to identify two or more failed login events within a five-minute interval on the same host.
 
-**Detection threshold:** 2 or more attempts within 5 minutes.
+**Detection threshold:** 
+This is a basic threshold-based detection query for lab analysis and is not configured as an automatically scheduled Splunk alert.
+2 or more attempts within 5 minutes.
 
 The search returned no matching results because the two observed events occurred on different dates.
 
