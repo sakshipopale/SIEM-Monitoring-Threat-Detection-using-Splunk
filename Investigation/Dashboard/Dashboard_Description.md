@@ -29,6 +29,7 @@ A Splunk Classic Dashboard created to monitor Windows Security Event Logs and vi
    - Source IP address
 
 5. **Repeated Failed Login Detection**
+   -This detection uses a basic five-minute threshold and is intended for lab analysis. It is not configured as a scheduled alert.
    - Checks for two or more failed events within five minutes on the same host.
    - No matching events were found in the available dataset.
 
